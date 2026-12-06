@@ -24,7 +24,7 @@ PATH
       cancancan
       devise (>= 5.0.0.rc)
       immutable-struct
-      rails (>= 7.1, < 8.1)
+      rails (>= 7.1, < 8.2)
       responders
       simple_form
       stimulus-rails
@@ -106,7 +106,7 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    addressable (2.8.8)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     base64 (0.3.0)
     bcrypt (3.1.21)
@@ -245,7 +245,7 @@ GEM
     psych (5.3.1)
       date
       stringio
-    public_suffix (7.0.0)
+    public_suffix (7.1.0)
     puma (7.1.0)
       nio4r (~> 2.0)
     racc (1.8.1)
@@ -415,7 +415,7 @@ DEPENDENCIES
   view_component
   web-console
   wobaduser!
-  wobapphelpers!
+  wobapphelpers (>= 6.00, >= 0)!
   wobauth!
 
 BUNDLED WITH
