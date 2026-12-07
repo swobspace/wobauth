@@ -24,7 +24,7 @@ PATH
       cancancan
       devise (>= 5.0.0.rc)
       immutable-struct
-      rails (>= 7.1, < 8.1)
+      rails (>= 7.1, < 8.2)
       responders
       simple_form
       stimulus-rails
@@ -377,10 +377,10 @@ GEM
       bindex (>= 0.4.0)
       railties (>= 6.0.0)
     websocket (1.2.11)
-    websocket-driver (0.8.0)
+    websocket-driver (0.9.2)
       base64
-      websocket-extensions (>= 0.1.0)
-    websocket-extensions (0.1.5)
+      websocket-extensions (>= 0.2.0)
+    websocket-extensions (0.3.0)
     xpath (3.2.0)
       nokogiri (~> 1.8)
     zeitwerk (2.7.4)
@@ -415,7 +415,7 @@ DEPENDENCIES
   view_component
   web-console
   wobaduser!
-  wobapphelpers!
+  wobapphelpers (>= 6.00, >= 0)!
   wobauth!
 
 BUNDLED WITH
