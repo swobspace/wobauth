@@ -9,26 +9,19 @@ require 'rspec/rails'
 require 'shoulda/matchers'
 require 'factory_bot'
 require 'capybara/rspec'
-# require 'capybara/poltergeist'
+require 'capybara-playwright-driver'
 require 'wobauth'
 
-Capybara.register_driver :mychrome do |app|
-  options = Selenium::WebDriver::Chrome::Options.new
-
-  options.add_argument("headless")
-  options.add_argument("window-size=1280x1280")
-  # options.add_argument("disable-gpu")
-
-  Capybara::Selenium::Driver.new(
+Capybara.register_driver :my_playwright do |app|
+  Capybara::Playwright::Driver.new(
     app,
-    browser: :chrome,
-    options: options
+    browser_type: :chromium,
+    headless: true,
+    viewport: { width: 1280, height: 1280 }
   )
 end
 
-# Capybara.javascript_driver = :selenium_chrome
-# Capybara.javascript_driver = :selenium_chrome_headless
-Capybara.javascript_driver = :mychrome
+Capybara.javascript_driver = :my_playwright
 Capybara.disable_animation = true
 
 # Requires supporting ruby files with custom matchers and macros, etc, in

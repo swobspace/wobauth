@@ -34,7 +34,7 @@ module Wobauth
         }.to change(Authority, :count).by(-1)
         expect(page).to have_css("table#wobauth_authorities")
         within 'div[data-controller="datatables"]' do
-          expect(page).to have_content /Showing .* of #{Authority.count} entries/
+          expect(page).to have_content /1 bis .* von #{Authority.count} Einträgen/
         end
       end
 

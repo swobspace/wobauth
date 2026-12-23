@@ -52,7 +52,7 @@ Gem::Specification.new do |s|
   s.add_development_dependency 'capybara'
   s.add_development_dependency 'launchy'
   s.add_development_dependency 'propshaft'
-  s.add_development_dependency "selenium-webdriver"
+  s.add_development_dependency 'capybara-playwright-driver'
   s.add_development_dependency 'turbo-rails'
   s.add_development_dependency 'jsbundling-rails'
   s.add_development_dependency 'cssbundling-rails'

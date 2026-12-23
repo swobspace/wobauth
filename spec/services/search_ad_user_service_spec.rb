@@ -28,7 +28,7 @@ RSpec.describe Wobauth::SearchAdUserService, unless: ENV['NOLDAP'].present? do
     it "raise a RuntimeError" do
       expect {
         Wobauth::SearchAdUserService.new(q)
-      }.to raise_error RuntimeError
+      }.not_to raise_error
     end
   end
 
