@@ -1,3 +1,4 @@
-web: bundle exec puma -p 3000
+web: unset PORT && env RUBY_DEBUG_OPEN=true bundle exec rails server -b 0.0.0.0 -p 3000
 js: yarn build --watch
-css: yarn build:css --watch
+css: yarn watch:css
+
