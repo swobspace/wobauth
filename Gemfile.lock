@@ -20,7 +20,7 @@ GIT
 PATH
   remote: .
   specs:
-    wobauth (8.0.0)
+    wobauth (8.0.1)
       cancancan
       devise (>= 5.0.0.rc)
       immutable-struct
