@@ -1,5 +1,5 @@
 module Wobauth
-  class Group < ActiveRecord::Base
+  class Group < ApplicationRecord
     # -- associations
     has_many :authorities, as: :authorizable, dependent: :destroy
     has_many :roles,       through: :authorities

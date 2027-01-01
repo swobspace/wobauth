@@ -1,6 +1,6 @@
 require_dependency 'wobauth/concerns/models/user_concerns'
 module Wobauth
-  class User < ActiveRecord::Base
+  class User < ApplicationRecord
     # dependencies within wobauth models
     include UserConcerns
 

@@ -1,5 +1,5 @@
 module Wobauth
-  class Membership < ActiveRecord::Base
+  class Membership < ApplicationRecord
     # -- associations
     belongs_to :user
     belongs_to :group
