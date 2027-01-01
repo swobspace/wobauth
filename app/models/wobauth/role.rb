@@ -1,5 +1,5 @@
 module Wobauth
-  class Role < ActiveRecord::Base
+  class Role < ApplicationRecord
     # -- associations
     has_many :authorities, dependent: :restrict_with_error
     has_many :users,  through:     :authorities,

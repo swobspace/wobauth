@@ -65,6 +65,20 @@ Upgrade
 
 For Upgrade from 3.x to 4.x you have to upgrade wobapphelpers
 
+The models of wobauth inherit from `ApplicationRecord` of your application. If your
+application doesn't have it yet, create app/models/application_record.rb:
+
+```ruby
+# main_app/app/models/application_record.rb
+
+class ApplicationRecord < ActiveRecord::Base
+  primary_abstract_class
+end
+```
+
+If you have your own app/models/wobauth/user.rb, change the superclass of
+`Wobauth::User` to `ApplicationRecord`, too.
+
 Configuration
 -------------
 
@@ -76,7 +90,7 @@ your application:
 ```ruby
 # main_app/app/models/wobauth/user.rb
 
-class Wobauth::User < ActiveRecord::Base
+class Wobauth::User < ApplicationRecord
   include Wobauth::Concerns::Models::User
 
   devise :database_authenticatable, :registerable,
